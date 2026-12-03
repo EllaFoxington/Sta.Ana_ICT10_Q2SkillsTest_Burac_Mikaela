@@ -1,0 +1,99 @@
+
+<!DOCTYPE html>
+<html>
+
+<head>
+
+    <title>Lionshire Railway Postal Department</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="stylesheet" href="https://pyscript.net/releases/2024.1.1/core.css">
+
+    <script type="module" src="https://pyscript.net/releases/2024.1.1/core.js"></script>
+
+</head>
+
+<body>
+
+    <div class="container">
+
+        <p class="subtitle">
+            L.S.R. • ESTABLISHED RAILWAY NETWORK
+        </p>
+
+        <h1>Lionshire</h1>
+
+        <h2>RAILWAY POSTAL DEPARTMENT</h2>
+
+        <p class="description">
+            Welcome, esteemed passenger.
+
+            Please consult the Lion Shire Railway
+            to locate the records of our registered
+            parcels and correspondence.
+        </p>
+
+        <div class="ornament">
+            ✦ ───── ❖ ───── ✦
+        </div>
+
+        <div class="notice">
+
+            <p>SERVICE NOTICE</p>
+
+            All parcels, letters, suspiciously shaped bow items,
+            and unidentified packages must be registered
+            before departure.
+
+        </div>
+
+        <div class="search-box">
+
+            <label for="element_name">
+                ENTER DISTRICT OF CHOICE
+            </label>
+
+            <input
+                type="text"
+                id="element_name"
+                placeholder="e.g. Carlos Landlock, OrnateLim"
+            >
+
+            <button py-click="element_checker">
+                Request Delivery Record
+            </button>
+
+        </div>
+
+        <div id="result" class="result">
+
+            <p class="waiting">
+                AWAITING POSTAL REQUEST...
+            </p>
+
+            <p class="small-text">
+                Please enter a route designation
+                to access the Central Registry.
+            </p>
+
+        </div>
+
+        <footer>
+
+            LSR • CENTRAL POSTAL MANAGEMENT SYSTEM
+
+            <br>
+
+            <span>
+                "May The Delivery Be In Your Favor."
+            </span>
+
+        </footer>
+
+    </div>
+
+    <script type="py" src="main.py"></script>
+
+</body>
+</html>
